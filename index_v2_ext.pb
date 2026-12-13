@@ -1,5 +1,4 @@
- �A)��%l}�(�7
-7D�ܬ_]Z���դd�%��
+ �a�Y_�i<k$(���=^�©l56��
 LegacyItem1Starfield Chronomark	watchface"Searchstars*#StarfieldWatchFace_AstroBox_Release2efdc847:icon.pngBpreview.pngJ复刻J	StarfieldJ星空J表盘J简约RxiaomiZxmws3Zxmws4p�
 LegacyItem8喵喵电子书	quick_app"NEORUAA*MiaoReader_AstroBox_Release261d87d0:icon.pngB	cover.pngJ实用工具J	电子书J阅读J小说RxiaomiZxmb10Zxmb10nfcZxmb9pp�
 LegacyItem9跃界	watchface"aurysian-yan*leap-n67-astrobox2fe87635:icon.pngB	cover.pngJ景深J壁纸J表盘J数据展示RxiaomiZxmb9pp�
@@ -772,8 +771,8 @@ force_paidp�
 979821130309拼毯	watchface"imwjh*astrobox-resource-9798211303092b559bbc:media/couverture-256.pngB'media/02-COUVERTURE拼毯-2160x1440.pngJ数字J彩色J设计JseegoodJ简约RxiaomiZxmrw6Zxmb10pZxmb9pp�
 com.ashafizullah.klikbandKlikBand	quick_app"ashafizullah*+astrobox-resource-com.ashafizullah.klikband2b6f0955:icon.pngB	cover.pngJ	伊斯兰J	穆斯林J礼拜时间J赞珠J伊斯兰历J实用工具J免费J离线J开源JIslamJMuslimJPrayer TimesJSholatRxiaomiZxmb9Zxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmrw5Z
 xmrw5xringZxmrw6Zxmws3Zxmws4Zxmws441Z
-xmws4xringZxmws5Zxmws541p�
-moe.orpu.neomusicNeoMusic	quick_app"	OrPudding*NeoMusic-AstroBox-Resource2f0b9517:media/icon.webpBmedia/cover.webpJ音乐J实用工具RxiaomiZxmrw5Z
+xmws4xringZxmws5Zxmws541p�
+moe.orpu.neomusicNeoMusic 手表版	quick_app"	OrPudding*NeoMusic-AstroBox-Resource2f905af5:media/icon.webpBmedia/cover.webpJ音乐J实用工具RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmws3Zxmws4Zxmws441Z
 xmws4xringZxmws5b
 force_paidp�
@@ -1640,10 +1639,7 @@ xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5b
 force_paidp�
 979876108505手势控制	watchface"Eternalovenn*astrobox-resource-97987610850527d23c2f:media/1000095990.pngBmedia/1000096002.jpgJ模块J优化J10proJ控制RxiaomiZxmb10pb
-force_paidp�
-com.komoridev.watermelon合成大西瓜	quick_app"	KomoriDev*kovela-watermelon2986955b:media/logo.pngBmedia/cover.pngJ趣味J游戏J休闲RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw6Zxmrw5Z
-xmrw5xringZxmws5Zxmws541Zxmws4Zxmws441Z
-xmws4xringZxmws3bpaidp�
+force_paidp�
 979861473033拳分夺秒	watchface"mechanic42d-alt*astrobox-resource-97986147303327019b7e:&media/拳分夺秒-正方形图标.pngB media/01-拳分夺秒-头图.jpgJ互动表盘J数字拳击J卡通动画J熄屏显示RxiaomiZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
 force_paidp�
 com.pengminglang.edcleveledc水平仪	quick_app"mechanic42d-alt*+astrobox-resource-com-pengminglang-edclevel2e2100c4:&media/edc水平仪-正方形图标.pngB#media/edc水平仪-横版头图.jpgJedcJedc水平仪J重力互动RxiaomiZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
@@ -2387,8 +2383,6 @@ force_paidp�
 <__NSFW__>RxiaomiZ
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmrw5b
-force_paidp�
-neomusicNeoMusiccanopus"	OrPudding*NeoMusic-Band-AstroBox-Resource22cde2e0:media/icon.webpBmedia/cover.webpJ音乐J	播放器JCanopusJ蓝牙J马达RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb11Zxmb11nfcb
 force_paidp�
 com.komoridev.landlord	斗地主	quick_app"	KomoriDev*kovela-landlord2b358423:media/logo.pngBmedia/cover.webpJ多人J联机J博弈J娱乐J卡牌RxiaomiZxmrw5Z
 xmrw5xringZxmrw6Zxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmws3Z
@@ -2495,9 +2489,14 @@ force_paidp�
 com.arknights.spoor.gacha环上方舟	quick_app"	SXM081115*+astrobox-resource-com-arknights-spoor-gacha25267815:media/icon.pngBmedia/figma_untitled2.webpJ明日方舟J抽卡模拟J环上方舟J基建系统J理智J望J方舟JArknightJ	ArknightsRxiaomiZxmb10pZxmb9pZxmrw5Z
 xmrw5xringZxmrw6Z
 xmws4xringZxmws441Zxmws4Zxmws541Zxmws5Zxmb11Zxmb9Zxmb10Zxmb11nfcZxmb10nfcb
-force_paidp�
-coronaCorona模块canopus"leset0ng*Corona-Relese2e66e138:media/logo.pngBmedia/Frame 29.pngJ模块JcanopusJ	资源包J图标J主题J字体RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcp�
+force_paidp�
 	naiwapack奶娃图标包res_pack"leset0ng*naiwa-icon-pack-rel2f2d71a6:media/canopus-character.pngB#media/character-icon-pack-promo.pngJ图标J	资源包J主题J搞笑J奶龙J卡通RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcb
 force_paidp�
 979810558294像素火影	watchface"xbtnb*astrobox-resource-9798105582942a2f9186:media/77230.pngBmedia/77229.jpgJ像素J格斗J火影J蓝牙联机J原生RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9pb
-force_paidp
+force_paidp�
+neomusicNeoMusic 手环版canopus"	OrPudding*NeoMusic-Band-AstroBox-Resource25de2f2a:media/icon.webpBmedia/cover.webpJ音乐J	播放器JCanopusJ蓝牙J马达RxiaomiZxmb9pZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcb
+force_paidp�
+coronaCorona模块canopus"leset0ng*Corona-Relese2f444273:media/logo.pngBmedia/Frame 29.pngJ模块JcanopusJ	资源包J图标J主题J字体RxiaomiZxmb10pZxmb11Zxmb11nfcZxmb10Zxmb10nfcp�
+com.komoridev.watermelon合成大西瓜	quick_app"	KomoriDev*kovela-watermelon286456fb:media/logo.pngBmedia/cover.pngJ趣味J游戏J休闲RxiaomiZxmb10Zxmb10nfcZxmb10pZxmb11Zxmb11nfcZxmb9Zxmb9pZxmrw6Zxmrw5Z
+xmrw5xringZxmws5Zxmws541Zxmws4Zxmws441Z
+xmws4xringZxmws3bpaidp
